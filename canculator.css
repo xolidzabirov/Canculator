@@ -23,9 +23,11 @@
 }
 .main{
     width: 38%;
+    height: 500px;
+    border-radius: 10px;
     margin: auto;
     margin-top: 50px;
-    padding: 10px;
+    padding: 5px;
     border: 4px solid #2e3b4b;
     color: white;
 }
@@ -36,7 +38,11 @@ body{
 .box{
     background-color: #2e3b4b;
     padding: 20px 46px;
-    border-top: 5px solid background: linear-gradient(to right ,#A430FF,#F318AD,#FF2171);;
+    margin-top: 3px;
+    height: 335px;
+    border-top: 5px solid 'background: linear-gradient(to right ,#A430FF,#F318AD,#FF2171)';
+    border-bottom-left-radius: 5px;
+    border-bottom-right-radius: 5px;
 }
 .block1 h1{
     font-weight: 600;
@@ -82,99 +88,99 @@ body{
 }
 .buttons{
     width: 90px;
-    height: 25px;
+    height: 50px;
     border: none;
     border-radius: 5px;
-    margin: 3px;
+    margin: 2px;
     font-size: 18px;
 }
 .btn{
     width: 90px;
-    height: 25px;
+    height: 50px;
     border: none;
     border-radius: 5px;
-    margin: 3px;
+    margin: 2px;
     font-size: 18px;
     background: linear-gradient(to right ,#A430FF,#F318AD,#FF2171);
 }
 .btn-zero{
     width: 90px;
-    height: 25px;
+    height: 50px;
     border: none;
     border-radius: 5px;
-    margin: 3px;
+    margin: 2px;
     font-size: 18px;
 }
 .btn-negative{
     width: 90px;
-    height: 25px;
+    height: 50px;
     border: none;
     border-radius: 5px;
-    margin: 3px;
+    margin: 2px;
     font-size: 18px;
 }
 .btn-minus{
     width: 90px;
-    height: 25px;
+    height: 50px;
     border: none;
     border-radius: 5px;
-    margin: 3px;
+    margin: 2px;
     font-size: 18px;
 }
 .btn-plus{
     width: 90px;
-    height: 25px;
+    height: 50px;
     border: none;
     border-radius: 5px;
-    margin: 3px;
+    margin: 2px;
     font-size: 18px;
 }
 .btn-multiplay{
     width: 90px;
-    height: 25px;
+    height: 50px;
     border: none;
     border-radius: 5px;
-    margin: 3px;
+    margin: 2px;
     font-size: 18px;
 }
 .btn-divide{
     width: 90px;
-    height: 25px;
+    height: 50px;
     border: none;
     border-radius: 5px;
-    margin: 3px;
+    margin: 2px;
     font-size: 18px;
 }
 .btn-module{
     width: 90px;
-    height: 25px;
+    height: 50px;
     border: none;
     border-radius: 5px;
-    margin: 3px;
+    margin: 2px;
     font-size: 18px;
 }
 .btn-scope{
     width: 40px;
-    height: 25px;
+    height: 50px;
     border: none;
     border-radius: 5px;
-    margin: 3px;
+    margin: 2px;
     font-size: 18px;
 }
 .btn-scope1{
     width: 40px;
-    height: 25px;
+    height: 50px;
     border: none;
     border-radius: 5px;
-    margin: 3px;
+    margin: 2px;
     font-size: 18px;
 }
 .btn-dot{
     width: 90px;
-    height: 25px;
+    height: 50px;
     border: none;
     border-radius: 5px;
-    margin: 3px;
+    margin: 2px;
     font-size: 18px;
 }
 .img{
@@ -218,13 +224,6 @@ body{
     text-align: center;
     padding: 10px 3px;
 }
-/* .one:hover{
-    background-color: #806a91;
-    width: 60px;
-    height: 60px;
-    border-radius: 50%;
-    padding: 15px 13px;
-} */
 .two{
     background-color: purple;
     width: 50px;
@@ -233,15 +232,12 @@ body{
     text-align: center;
     padding: 10px 3px;
 }
-/* .two:hover{
-    background-color: rgb(241, 111, 241);
-    width: 60px;
-    height: 60px;
-    border-radius: 50%;
-    padding: 15px 13px;
-} */
 .pMath{
     color: gray;
+    /* text-align: end;
+    outline: none;
+    background-color: #212A35;
+    border: none; */
 }
 .pMath:hover{
     cursor: pointer;

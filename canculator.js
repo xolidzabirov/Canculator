@@ -129,7 +129,7 @@ buttons.forEach((button) => {
             evall.innerHTML = '0';
         }
         else if (pMath.innerHTML.length < '42') {
-            if (pMath.innerHTML === "0" && pMath.innerHTML != '.') {
+            if (pMath.innerHTML === "0" && pMath.innerHTML != ".") {
                 pMath.innerHTML = button.innerHTML;
             } else {
                 pMath.innerHTML += button.innerHTML;
